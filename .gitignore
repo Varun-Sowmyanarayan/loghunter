@@ -1,0 +1,9 @@
+# Mac junk files that nobody needs on GitHub
+.DS_Store
+# The fake log, because the script makes it fresh each time
+access.log
+# Python's automatic cache folder
+__pycache__/
+# Virtual environment folders, in case you ever add one
+venv/
+.venv/
